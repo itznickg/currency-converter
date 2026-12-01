@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Assignment 2 Nicolas Gomez</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="scripts/script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>
+            Assignment 2<br>
+            Nicolas Gomez<br>
+            Instructor: Sukhbir Tatla
+        </h1>
+        <hr>
+    </header>
+
+    <main>
+        <h2>Currency Converter</h2>
+        <p>Enter an amount in the textbox and click the appropriate button.</p>
+
+        <section class="currency-section">
+            <h3>US Dollar and Canadian Dollar</h3>
+
+            <div class="conversion">
+                <label for="usdCad">USD to CAD:</label>
+                <input type="number" id="usdCad" min="0" step="any"
+                       placeholder="Enter USD">
+                <button type="button" id="btnUsdCad">Convert</button>
+                <p id="resultUsdCad" aria-live="polite">Result will appear here.</p>
+            </div>
+
+            <div class="conversion">
+                <label for="cadUsd">CAD to USD:</label>
+                <input type="number" id="cadUsd" min="0" step="any"
+                       placeholder="Enter CAD">
+                <button type="button" id="btnCadUsd">Convert</button>
+                <p id="resultCadUsd" aria-live="polite">Result will appear here.</p>
+            </div>
+        </section>
+
+        <section class="currency-section">
+            <h3>US Dollar and Swiss Franc</h3>
+
+            <div class="conversion">
+                <label for="usdChf">USD to Franc:</label>
+                <input type="number" id="usdChf" min="0" step="any"
+                       placeholder="Enter USD">
+                <button type="button" id="btnUsdChf">Convert</button>
+                <p id="resultUsdChf" aria-live="polite">Result will appear here.</p>
+            </div>
+
+            <div class="conversion">
+                <label for="chfUsd">Franc to USD:</label>
+                <input type="number" id="chfUsd" min="0" step="any"
+                       placeholder="Enter Francs">
+                <button type="button" id="btnChfUsd">Convert</button>
+                <p id="resultChfUsd" aria-live="polite">Result will appear here.</p>
+            </div>
+        </section>
+
+        <section class="currency-section">
+            <h3>US Dollar and Euro</h3>
+
+            <div class="conversion">
+                <label for="usdEur">USD to Euros:</label>
+                <input type="number" id="usdEur" min="0" step="any"
+                       placeholder="Enter USD">
+                <button type="button" id="btnUsdEur">Convert</button>
+                <p id="resultUsdEur" aria-live="polite">Result will appear here.</p>
+            </div>
+
+            <div class="conversion">
+                <label for="eurUsd">Euros to USD:</label>
+                <input type="number" id="eurUsd" min="0" step="any"
+                       placeholder="Enter Euros">
+                <button type="button" id="btnEurUsd">Convert</button>
+                <p id="resultEurUsd" aria-live="polite">Result will appear here.</p>
+            </div>
+        </section>
+
+        <section class="currency-section">
+            <h3>US Dollar and Indian Rupee</h3>
+
+            <div class="conversion">
+                <label for="usdInr">USD to INR:</label>
+                <input type="number" id="usdInr" min="0" step="any"
+                       placeholder="Enter USD">
+                <button type="button" id="btnUsdInr">Convert</button>
+                <p id="resultUsdInr" aria-live="polite">Result will appear here.</p>
+            </div>
+
+            <div class="conversion">
+                <label for="inrUsd">INR to USD:</label>
+                <input type="number" id="inrUsd" min="0" step="any"
+                       placeholder="Enter INR">
+                <button type="button" id="btnInrUsd">Convert</button>
+                <p id="resultInrUsd" aria-live="polite">Result will appear here.</p>
+            </div>
+        </section>
+
+        <div class="clear-section">
+            <button type="button" id="clearButton" class="clear-button">
+                Clear All
+            </button>
+        </div>
+    </main>
+
+    <footer>
+        <p>Assignment 2 - The Currency Converter</p>
+    </footer>
+
+</body>
+</html>
